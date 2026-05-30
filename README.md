@@ -37,4 +37,4 @@ Public transparency does not mean publishing private trading code, API integrati
 ## Official Links
 
 - Website: https://scainetwork.com
-- Main public repository: https://github.com/SCAI-NETWORK/Official-public-repository-for-SCAI-Social-AI-Network-documentation-roadmap-and-transparency-updates
+- Main public repository: https://github.com/SCAINETWORK/Official-public-repository-for-SCAI-Social-AI-Network-documentation-roadmap-and-transparency-updates
