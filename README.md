@@ -34,6 +34,10 @@ Fixed supply target: **1,000,000,000 SCAI**
 
 Public transparency does not mean publishing private trading code, API integrations, credentials, signer material, server details or proprietary decision engines.
 
+## Latest Transparency Note
+
+**2026-06-08:** SCAI continues to separate public trust materials from private execution infrastructure. Public-facing channels now include website documentation, roadmap updates, transparency notes, security references and long-form publishing channels. Proprietary bot logic, server operations and credentials remain private by design.
+
 ## Official Links
 
 - Website: https://scainetwork.com
